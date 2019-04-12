@@ -35,6 +35,8 @@ break
 
 ## Introduction to Comunica (0:45) (JVH)
 
+(slides)
+
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
