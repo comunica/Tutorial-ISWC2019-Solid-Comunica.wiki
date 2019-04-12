@@ -28,7 +28,9 @@ Some high-level presentation that shows the need for decentralization, mainly fo
 * Show editing of files and ACL (creating/editing files from GUI+curl)
 
 -------------
+
 break
+
 -------------
 
 ## Introduction to Comunica (0:45) (JVH)
@@ -43,7 +45,9 @@ break
 * Hands-on: SPARQL querying via JS code (0:45) (similar to first ESWC tutorial hands-on)
 
 -------------
+
 lunch
+
 -------------
 
 # Afternoon (2 x 1:30)
@@ -65,7 +69,9 @@ lunch
 * Hands-on: GraphQL-LD via JS code (0:20)
 
 -------------
+
 break
+
 -------------
 
 (1:30 to spare)
