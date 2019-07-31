@@ -4,19 +4,25 @@
 
 (slides)
 
+**TODO**: Make slides
+
 * Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
 * Overview of the day
 
-## Introduction to Solid (0:30) (RT)
+## Introduction to Solid (0:30) (RT/JR)
 
 (slides)
+
+**TODO**: Make slides
 
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
 
-## Getting started with Solid (0:45) (RT)
+## Getting started with Solid (0:45) (RT/JR)
 
 (hands-on)
+
+**TODO**: Make slides
 
 * Create a Solid account + data pod
 * Show editing of files and ACL (creating/editing files from GUI+curl)
@@ -31,6 +37,8 @@ break
 
 (slides)
 
+**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides
+
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
@@ -38,7 +46,9 @@ break
 
 (slides + hands-on)
 
-* Hands-on: SPARQL querying via JS code (0:45) (similar to first ESWC tutorial hands-on)
+Repo: https://github.com/comunica/Tutorial-Comunica-Querying-Data (no changes needed)
+
+* Hands-on: SPARQL querying via JS code (0:45) (identifcal to first ESWC tutorial hands-on)
 
 -------------
 
@@ -52,6 +62,8 @@ lunch
 
 (slides + hands-on)
 
+**TODO**: make slides and hands-on wiki page
+
 * Explain LDflex (0:15)
 * Hands-on: LDflex playground (0:10)
 * Hands-on: LDflex via JS code (0:20)
@@ -59,6 +71,8 @@ lunch
 ## GraphQL-LD (0:45) (RT)
 
 (slides + hands-on)
+
+**TODO**: make slides and hands-on wiki page
 
 * Explain GraphQL-LD (0:15)
 * Hands-on: GraphQL-LD in Web client (0:10)
