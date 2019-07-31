@@ -1,17 +1,11 @@
 # Morning (2 x 1:30)
 
-## Introduction (0:10) (RT)
+## Introduction (0:15) (RT)
 
 (slides)
 
-* Goal: Learning to use technologies to enable decentralized Web applications
+* Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
 * Overview of the day
-
-## The need for decentralization (0:20) (RV?)
-
-(slides)
-
-Some high-level presentation that shows the need for decentralization, mainly for inspiration.
 
 ## Introduction to Solid (0:30) (RT)
 
@@ -20,7 +14,7 @@ Some high-level presentation that shows the need for decentralization, mainly fo
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
 
-## Getting started with Solid (0:30) (RT)
+## Getting started with Solid (0:45) (RT)
 
 (hands-on)
 
@@ -54,7 +48,7 @@ lunch
 
 # Afternoon (2 x 1:30)
 
-## LDflex (0:45) (RV?)
+## LDflex (0:45) (JVH)
 
 (slides + hands-on)
 
@@ -76,4 +70,6 @@ break
 
 -------------
 
-(1:30 to spare)
+## Hackathon (1:30)
+
+(free format, we give some datasets, they can play around with tools)
