@@ -9,7 +9,7 @@
 * Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
 * Overview of the day
 
-## Introduction to Solid (0:30) (RT/JR)
+## Introduction to Solid (0:30) (RT)
 
 (slides)
 
@@ -18,7 +18,7 @@
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
 
-## Getting started with Solid (0:45) (RT/JR)
+## Getting started with Solid (0:45) (RT)
 
 (hands-on)
 
