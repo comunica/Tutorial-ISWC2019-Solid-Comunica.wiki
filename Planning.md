@@ -1,10 +1,19 @@
+Relevant repos:
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
+
 # Morning (2 x 1:30)
 
 ## Introduction (0:15) (RT)
 
 (slides)
 
-**TODO**: Make slides (Tutorial-ISWC2019-Slides-Introduction)
+**TODO**: Make slides
+
+Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
 
 * Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
 * Overview of the day
@@ -13,7 +22,9 @@
 
 (slides)
 
-**TODO**: Make slides (Tutorial-ISWC2019-Slides-Solid)
+**TODO**: Make slides
+
+Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
 
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
@@ -37,7 +48,9 @@ break
 
 (slides)
 
-**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides (to Tutorial-ISWC2019-Slides-Comunica)
+Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
+
+**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides
 
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
@@ -62,7 +75,9 @@ lunch
 
 (slides + hands-on)
 
-**TODO**: make slides (ISWC2019-Slides-LDflex) and refer to tutorial from https://github.com/solid/profile-viewer-react
+**TODO**: make slides and refer to tutorial from https://github.com/solid/profile-viewer-react
+
+Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 
 * Explain LDflex (0:15)
 * Hands-on: LDflex playground (0:10)
@@ -70,7 +85,9 @@ lunch
 
 ## GraphQL-LD (0:45) (RT)
 
-(slides (ISWC2019-Slides-GraphQL-LD) + hands-on)
+(slides + hands-on)
+
+Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 
 **TODO**: make slides and hands-on wiki page
 
