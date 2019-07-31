@@ -13,7 +13,7 @@ TODOs:
 * [ ] **JR:** Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
 * [ ] **RT:** Make GraphQL-LD slides (15m)
 * [ ] **RT:** Make GraphQL-LD walkthrough (30m)
-* [ ] **RT:** Prepare ideas for hackathon (90m)
+* [ ] **RT:** _Prepare ideas for hackathon (90m)
 * [ ] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
 # Morning (2 x 1:30)
