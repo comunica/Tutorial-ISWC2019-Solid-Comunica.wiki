@@ -27,14 +27,14 @@ break
 
 -------------
 
-## Introduction to Comunica (0:45) (JVH)
+## Introduction to Comunica (0:45) (JR)
 
 (slides)
 
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
-## Getting started with Comunica (0:45) (JVH)
+## Getting started with Comunica (0:45) (JR)
 
 (slides + hands-on)
 
@@ -48,7 +48,7 @@ lunch
 
 # Afternoon (2 x 1:30)
 
-## LDflex (0:45) (JVH)
+## LDflex (0:45) (JR)
 
 (slides + hands-on)
 
