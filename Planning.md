@@ -66,7 +66,7 @@ lunch
 
 * Explain LDflex (0:15)
 * Hands-on: LDflex playground (0:10)
-* Hands-on: LDflex via JS code (0:20)
+* Hands-on: LDflex via JS/React code (0:20) (see profile viewer)
 
 ## GraphQL-LD (0:45) (RT)
 
