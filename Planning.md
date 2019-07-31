@@ -5,13 +5,21 @@ Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 
+TODOs:
+* [ ] Make slides introduction (15m)
+* [ ] Make slides solid introduction (30m)
+* [ ] Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid) (45m)
+* [ ] Make comunica introduction (fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
+* [ ] Make LDflex slides (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
+* [ ] Make GraphQL-LD slides (15m)
+* [ ] Make GraphQL-LD walkthrough (wiki page) (30m)
+* [ ] Prepare ideas for hackathon (90m)
+
 # Morning (2 x 1:30)
 
 ## Introduction (0:15) (RT)
 
 (slides)
-
-**TODO**: Make slides
 
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
 
@@ -22,8 +30,6 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
 
 (slides)
 
-**TODO**: Make slides
-
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
 
 * Solid history + background (and Inrupt) (0:15)
@@ -32,8 +38,6 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
 ## Getting started with Solid (0:45) (RT)
 
 (hands-on)
-
-**TODO**: Make walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid)
 
 * Create a Solid account + data pod
 * Show editing of files and ACL (creating/editing files from GUI+curl)
@@ -50,8 +54,6 @@ break
 
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
 
-**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides
-
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
@@ -59,7 +61,7 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
 
 (hands-on)
 
-Repo: https://github.com/comunica/Tutorial-Comunica-Querying-Data (no changes needed)
+Repo: https://github.com/comunica/Tutorial-Comunica-Querying-Data
 
 * Hands-on: SPARQL querying via JS code (0:45) (identical to first ESWC tutorial hands-on)
 
@@ -75,8 +77,6 @@ lunch
 
 (slides + hands-on)
 
-**TODO**: make slides and refer to tutorial from https://github.com/solid/profile-viewer-react
-
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 
 * Explain LDflex (0:15)
@@ -88,8 +88,6 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 (slides + hands-on)
 
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
-
-**TODO**: make slides and hands-on wiki page
 
 * Explain GraphQL-LD (0:15)
 * Hands-on: GraphQL-LD in Web client (0:10)
