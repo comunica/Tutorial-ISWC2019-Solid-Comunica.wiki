@@ -10,10 +10,11 @@ TODOs:
 * [ ] Make slides solid introduction (30m)
 * [ ] Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid) (45m)
 * [ ] Make comunica introduction (fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
-* [ ] Make LDflex slides (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
+* [ ] Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
 * [ ] Make GraphQL-LD slides (15m)
-* [ ] Make GraphQL-LD walkthrough (wiki page) (30m)
+* [ ] Make GraphQL-LD walkthrough (30m)
 * [ ] Prepare ideas for hackathon (90m)
+* [ ] Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
 # Morning (2 x 1:30)
 
@@ -77,7 +78,8 @@ lunch
 
 (slides + hands-on)
 
-Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
+Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
+Repo hands-on: https://github.com/solid/profile-viewer-react
 
 * Explain LDflex (0:15)
 * Hands-on: LDflex playground (0:10)
@@ -87,7 +89,8 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 
 (slides + hands-on)
 
-Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
+Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
+Repo hands-on: https://github.com/comunica/Tutorial-GraphQL-LD
 
 * Explain GraphQL-LD (0:15)
 * Hands-on: GraphQL-LD in Web client (0:10)
