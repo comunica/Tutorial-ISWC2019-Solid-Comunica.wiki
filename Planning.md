@@ -6,15 +6,15 @@ Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 
 TODOs:
-* [ ] Make slides introduction (15m)
-* [ ] Make slides solid introduction (30m)
-* [ ] Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid) (45m)
-* [ ] Make comunica introduction (fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
-* [ ] Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
-* [ ] Make GraphQL-LD slides (15m)
-* [ ] Make GraphQL-LD walkthrough (30m)
-* [ ] Prepare ideas for hackathon (90m)
-* [ ] Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
+* [ ] **RT:** Make slides introduction (15m)
+* [ ] **RT:** Make slides solid introduction (30m)
+* [ ] **RT:** Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid) (45m)
+* [ ] **JR:** Make comunica introduction (fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
+* [ ] **JR:** Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
+* [ ] **RT:** Make GraphQL-LD slides (15m)
+* [ ] **RT:** Make GraphQL-LD walkthrough (30m)
+* [ ] **RT:** Prepare ideas for hackathon (90m)
+* [ ] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
 # Morning (2 x 1:30)
 
