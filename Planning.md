@@ -6,6 +6,7 @@ Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 
 TODOs:
+* [ ] **RT:** Initialize repos + CI
 * [ ] **RT:** Make slides introduction (15m)
 * [ ] **RT:** Make slides solid introduction (30m)
 * [ ] **RT:** Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid) (45m)
