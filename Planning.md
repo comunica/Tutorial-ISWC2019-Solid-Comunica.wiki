@@ -4,7 +4,7 @@
 
 (slides)
 
-**TODO**: Make slides
+**TODO**: Make slides (Tutorial-ISWC2019-Slides-Introduction)
 
 * Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
 * Overview of the day
@@ -13,7 +13,7 @@
 
 (slides)
 
-**TODO**: Make slides
+**TODO**: Make slides (Tutorial-ISWC2019-Slides-Solid)
 
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
@@ -22,7 +22,7 @@
 
 (hands-on)
 
-**TODO**: Make slides
+**TODO**: Make walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid)
 
 * Create a Solid account + data pod
 * Show editing of files and ACL (creating/editing files from GUI+curl)
@@ -37,18 +37,18 @@ break
 
 (slides)
 
-**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides
+**TODO**: fork slides from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides (to Tutorial-ISWC2019-Slides-Comunica)
 
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
 ## Getting started with Comunica (0:45) (JR)
 
-(slides + hands-on)
+(hands-on)
 
 Repo: https://github.com/comunica/Tutorial-Comunica-Querying-Data (no changes needed)
 
-* Hands-on: SPARQL querying via JS code (0:45) (identifcal to first ESWC tutorial hands-on)
+* Hands-on: SPARQL querying via JS code (0:45) (identical to first ESWC tutorial hands-on)
 
 -------------
 
@@ -62,7 +62,7 @@ lunch
 
 (slides + hands-on)
 
-**TODO**: make slides and hands-on wiki page
+**TODO**: make slides (ISWC2019-Slides-LDflex) and refer to tutorial from https://github.com/solid/profile-viewer-react
 
 * Explain LDflex (0:15)
 * Hands-on: LDflex playground (0:10)
@@ -70,7 +70,7 @@ lunch
 
 ## GraphQL-LD (0:45) (RT)
 
-(slides + hands-on)
+(slides (ISWC2019-Slides-GraphQL-LD) + hands-on)
 
 **TODO**: make slides and hands-on wiki page
 
