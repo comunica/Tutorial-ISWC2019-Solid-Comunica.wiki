@@ -13,7 +13,7 @@ TODOs:
 * [ ] **JR:** Update comunica introduction (forked from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
 * [ ] **JR:** Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
 * [ ] **RT:** Make GraphQL-LD slides (15m) (use some parts from https://github.com/rubensworks/slides-2019-iswc-graphql-rdf)
-* [ ] **RT:** Make GraphQL-LD walkthrough (30m)
+* [ ] **RT:** Make GraphQL-LD walkthrough (30m) (like profile viewer, but focus on grouped data?)
 * [ ] **RT:** _Prepare ideas for hackathon (90m)
 * [ ] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
