@@ -25,7 +25,7 @@ TODOs:
 
 Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
 
-* Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation)
+* Goal: Learning to use technologies to enable decentralized Web applications (+some background+motivation) (take parts from https://www.rubensworks.net/raw/slides/2019/oslo-solid/#index-why)
 * Overview of the day
 
 ## Introduction to Solid (0:30) (RT)
