@@ -1,6 +1,7 @@
 Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-Introduction
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
+* https://github.com/comunica/Tutorial-Solid-Getting-Started/wiki/Tutorial-walkthrough
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
@@ -9,7 +10,7 @@ TODOs:
 * [X] **RT:** Initialize repos + CI
 * [ ] **RT:** Make slides introduction (15m)
 * [X] **RT:** Make slides solid introduction (30m)
-* [ ] **RT:** Make solid walkthrough (wiki page on Tutorial-ISWC2019-Slides-Solid, based on https://github.com/solid/userguide) (45m)
+* [ ] **RT:** Make solid walkthrough (based on https://github.com/solid/userguide) (45m)
 * [ ] **JR:** Update comunica introduction (forked from https://github.com/comunica/Tutorial-ESWC2019-Comunica-Basic-Slides) (45m)
 * [ ] **JR:** Make LDflex slides (and walkthrough if needed?) (refer to tutorial from https://github.com/solid/profile-viewer-react) (15m)
 * [ ] **RT:** Make GraphQL-LD slides (15m) (use some parts from https://github.com/rubensworks/slides-2019-iswc-graphql-rdf)
