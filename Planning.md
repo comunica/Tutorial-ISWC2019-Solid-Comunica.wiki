@@ -42,8 +42,10 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
 
 (hands-on)
 
+Repo: https://github.com/comunica/Tutorial-Solid-Getting-Started/wiki/Tutorial-walkthrough
+
 * Create a Solid account + data pod
-* Show editing of files and ACL (creating/editing files from GUI+curl)
+* Show editing of files and ACL (creating/editing files from GUI)
 
 -------------
 
