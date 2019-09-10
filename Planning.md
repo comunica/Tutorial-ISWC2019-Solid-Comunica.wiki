@@ -5,6 +5,7 @@ Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
+* https://github.com/comunica/Tutorial-Solid-GraphQL-LD-Profile-Viewer
 
 TODOs:
 * [X] **RT:** Initialize repos + CI
@@ -94,7 +95,7 @@ Repo hands-on: https://github.com/solid/profile-viewer-react
 (slides + hands-on)
 
 Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
-Repo hands-on: https://github.com/comunica/Tutorial-GraphQL-LD
+Repo hands-on: https://github.com/comunica/Tutorial-Solid-GraphQL-LD-Profile-Viewer
 
 * Explain GraphQL-LD (0:15)
 * Hands-on: GraphQL-LD in Web client (0:10)
