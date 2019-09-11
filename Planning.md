@@ -19,9 +19,9 @@ TODOs:
 * [ ] **RT:** _Prepare ideas for hackathon (90m)
 * [ ] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
-# Morning (2 x 1:30)
+# Morning (2 x 1:20)
 
-## Introduction (0:15) (RT)
+## Introduction (0:10) (RT)
 
 (slides)
 
@@ -39,7 +39,7 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Solid
 * Solid history + background (and Inrupt) (0:15)
 * Solid tooling + use cases (0:15)
 
-## Getting started with Solid (0:45) (RT)
+## Getting started with Solid (0:40) (RT)
 
 (hands-on)
 
@@ -54,7 +54,7 @@ break
 
 -------------
 
-## Introduction to Comunica (0:45) (JR)
+## Introduction to Comunica (0:40) (JR)
 
 (slides)
 
@@ -63,7 +63,7 @@ Repo: https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica
 * Introduction to Comunica (~basic slides for ESWC Tutorial + pointers to advanced usage) (0:30)
 * Browser usage examples (0:15) (also show that public files on Solid pods can be queried)
 
-## Getting started with Comunica (0:45) (JR)
+## Getting started with Comunica (0:40) (JR)
 
 (hands-on)
 
@@ -77,27 +77,27 @@ lunch
 
 -------------
 
-# Afternoon (2 x 1:30)
+# Afternoon (2 x 1:20)
 
-## LDflex (0:45) (JR)
+## LDflex (0:40) (JR)
 
 (slides + hands-on)
 
 Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 Repo hands-on: https://github.com/solid/profile-viewer-react
 
-* Explain LDflex (0:15)
+* Explain LDflex (0:10)
 * Hands-on: LDflex playground (0:10)
 * Hands-on: LDflex via JS/React code (0:20) (see profile viewer)
 
-## GraphQL-LD (0:45) (RT)
+## GraphQL-LD (0:40) (RT)
 
 (slides + hands-on)
 
 Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 Repo hands-on: https://github.com/comunica/Tutorial-Solid-GraphQL-LD-Profile-Viewer
 
-* Explain GraphQL-LD (0:15)
+* Explain GraphQL-LD (0:10)
 * Hands-on: GraphQL-LD in Web client (0:10)
 * Hands-on: GraphQL-LD via JS code (0:20)
 
@@ -107,6 +107,6 @@ break
 
 -------------
 
-## Hackathon (1:30)
+## Hackathon (1:20)
 
 (free format, we give some datasets, they can play around with tools)
