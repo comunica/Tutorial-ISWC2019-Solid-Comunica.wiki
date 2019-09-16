@@ -9,15 +9,15 @@ Relevant repos:
 
 TODOs:
 * [X] **RT:** Initialize repos + CI
-* [ ] **RT:** Make slides introduction (15m)
+* [X] **RT:** Make slides introduction (15m)
 * [X] **RT:** Make slides solid introduction (30m)
 * [X] **RT:** Make solid walkthrough (based on https://github.com/solid/userguide) (45m)
 * [ ] **JR:** Update comunica introduction (update https://github.com/comunica/Tutorial-ISWC2019-Slides-Comunica) (45m)
 * [ ] **JR:** Make LDflex slides (code: https://github.com/solid/profile-viewer-react) (make walkthrough like https://github.com/comunica/Tutorial-Solid-GraphQL-LD-Profile-Viewer/) (15m)
 * [X] **RT:** Make GraphQL-LD slides (15m) (use some parts from https://github.com/rubensworks/slides-2019-iswc-graphql-rdf)
 * [X] **RT:** Make GraphQL-LD walkthrough (30m) (like profile viewer, but focus on grouped data?)
-* [ ] **RT:** _Prepare ideas for hackathon (90m)
-* [ ] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
+* [X] **RT:** _Prepare ideas for hackathon (90m)
+* [X] **RT:** _Add links to all of the relevant repos and pages to https://comunica.github.io/Tutorial-ISWC2019-Solid-Comunica/
 
 # Morning (2 x 1:20)
 
@@ -110,4 +110,6 @@ break
 
 ## Hackathon (1:20)
 
-(free format, we give some datasets, they can play around with tools)
+Repo slides: https://github.com/comunica/Tutorial-ISWC2019-Slides-Hackathon
+
+(free format, play around with tools)
