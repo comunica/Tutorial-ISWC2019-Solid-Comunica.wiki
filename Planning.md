@@ -6,6 +6,7 @@ Relevant repos:
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-LDflex
 * https://github.com/comunica/Tutorial-ISWC2019-Slides-GraphQL-LD
 * https://github.com/comunica/Tutorial-Solid-GraphQL-LD-Profile-Viewer
+* https://github.com/comunica/Tutorial-ISWC2019-Slides-Hackathon
 
 TODOs:
 * [X] **RT:** Initialize repos + CI
